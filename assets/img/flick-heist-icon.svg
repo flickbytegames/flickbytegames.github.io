@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- App icon draft (Play Store needs 512x512 PNG). The thief on a vault-door background. -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#2E3A55"/>
+      <stop offset="1" stop-color="#12151E"/>
+    </radialGradient>
+    <radialGradient id="gold" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#FFE38A"/>
+      <stop offset="0.7" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#D99A12"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#3A4663" stroke-width="18"/>
+  <g fill="#3A4663">
+    <circle cx="256" cy="46" r="12"/><circle cx="466" cy="256" r="12"/><circle cx="256" cy="466" r="12"/><circle cx="46" cy="256" r="12"/>
+  </g>
+  <!-- motion streaks -->
+  <g stroke="#FFC93C" stroke-width="16" stroke-linecap="round" opacity="0.5">
+    <line x1="70" y1="360" x2="150" y2="330"/>
+    <line x1="60" y1="300" x2="130" y2="280"/>
+  </g>
+  <!-- thief -->
+  <circle cx="276" cy="256" r="150" fill="url(#gold)" stroke="#5a4310" stroke-width="12"/>
+  <ellipse cx="226" cy="180" rx="44" ry="24" fill="#ffffff" opacity="0.7" transform="rotate(-32 226 180)"/>
+  <path d="M120 236 Q276 204 432 236 L434 290 Q276 264 118 290 Z" fill="#1E1E26"/>
+  <path d="M424 240 L478 214 L468 254 Z" fill="#1E1E26"/>
+  <path d="M426 282 L480 296 L452 318 Z" fill="#1E1E26"/>
+  <ellipse cx="230" cy="260" rx="26" ry="23" fill="#ffffff"/>
+  <ellipse cx="322" cy="260" rx="26" ry="23" fill="#ffffff"/>
+  <circle cx="238" cy="263" r="12" fill="#1E1E26"/>
+  <circle cx="330" cy="263" r="12" fill="#1E1E26"/>
+  <path d="M244 334 Q278 362 312 330" stroke="#1E1E26" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <!-- gem -->
+  <path d="M380 90 L404 60 L444 60 L468 90 L424 148 Z" fill="#4FE3C1" stroke="#17705D" stroke-width="6" stroke-linejoin="round"/>
+</svg>

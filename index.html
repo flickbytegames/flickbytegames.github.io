@@ -3,20 +3,241 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Flick Heist</title>
-<style>
-  body { margin:0; background:#12151e; color:#e8ecf4; font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
-  main { max-width:640px; margin:0 auto; padding:48px 16px; text-align:center; }
-  h1 { color:#ffc93c; font-size:2.4rem; margin:0; }
-  p { color:#a9b3c9; }
-  a { color:#5cd6ff; }
-</style>
+<title>Flickbyte Games: independent game studio</title>
+<meta name="description" content="Flickbyte Games is a tiny independent studio making physics-driven, one-more-try games for mobile. Now making Flick Heist and SkyBrawl.">
+<meta name="theme-color" content="#f2ede4">
+<meta property="og:title" content="Flickbyte Games">
+<meta property="og:description" content="A tiny independent studio making physics-driven, one-more-try mobile games.">
+<meta property="og:image" content="https://flickbytegames.github.io/assets/img/flick-heist-feature.webp">
+<meta property="og:url" content="https://flickbytegames.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/img/flickbyte-logo.svg">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/barlow-condensed-extrabold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
-<main>
-  <h1>Flick Heist</h1>
-  <p>A one-thumb slingshot heist game for Android. Flick the tiny thief, grab the loot, dodge lasers and guards, and escape the vault.</p>
-  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:kanjiaabhi45@gmail.com">Contact</a></p>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Flickbyte Games, home">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="8" cy="38" r="3.2" fill="#14121a" opacity=".35"/>
+        <circle cx="15" cy="30" r="3.6" fill="#14121a" opacity=".55"/>
+        <circle cx="22" cy="23.5" r="4" fill="#14121a" opacity=".8"/>
+        <rect x="24" y="4" width="20" height="20" rx="5.5" fill="#ffc93c" stroke="#14121a" stroke-width="2.4"/>
+        <rect x="29" y="10.5" width="3" height="6" rx="1" fill="#14121a"/>
+        <rect x="36" y="10.5" width="3" height="6" rx="1" fill="#14121a"/>
+      </svg>
+      <span>Flickbyte<small>GAMES</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#games">Games</a>
+      <a href="#studio">Studio</a>
+      <a class="pill" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- =============== HERO (playable) =============== -->
+  <section class="hero" aria-label="Introduction">
+    <canvas aria-hidden="true"></canvas>
+    <div class="ball-handle" aria-hidden="true"></div>
+    <div class="hero-content wrap">
+      <div class="hero-top mono fade-in">
+        <span>Independent game studio</span>
+        <span>Mobile &middot; Physics &middot; Fun</span>
+      </div>
+      <h1 class="display">
+        <span class="line"><span class="word" style="--i:0">We&nbsp;</span><span class="word" style="--i:1">make&nbsp;</span><span class="word accent" style="--i:2">games</span></span>
+        <span class="line"><span class="word" style="--i:3">you&nbsp;</span><span class="word outline-text" style="--i:4">can't&nbsp;</span></span>
+        <span class="line"><span class="word" style="--i:5">put&nbsp;</span><span class="word" style="--i:6">down.</span></span>
+      </h1>
+      <div class="hero-bottom fade-in">
+        <p>Flickbyte Games is a tiny studio building physics-driven games that feel great from the very first touch.</p>
+        <div class="play-hint">
+          <span class="mono">Psst: grab the ball,<br>pull back &amp; let go</span>
+          <span class="score" aria-live="polite">00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== MARQUEE =============== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Flick</span><span class="star">&#10022;</span><span>Brawl</span><span class="star">&#10022;</span><span>Play</span><span class="star">&#10022;</span><span>Repeat</span><span class="star">&#10022;</span>
+      <span>Flick</span><span class="star">&#10022;</span><span>Brawl</span><span class="star">&#10022;</span><span>Play</span><span class="star">&#10022;</span><span>Repeat</span><span class="star">&#10022;</span>
+      <span>Flick</span><span class="star">&#10022;</span><span>Brawl</span><span class="star">&#10022;</span><span>Play</span><span class="star">&#10022;</span><span>Repeat</span><span class="star">&#10022;</span>
+      <span>Flick</span><span class="star">&#10022;</span><span>Brawl</span><span class="star">&#10022;</span><span>Play</span><span class="star">&#10022;</span><span>Repeat</span><span class="star">&#10022;</span>
+    </div>
+  </div>
+
+  <!-- =============== GAMES =============== -->
+  <section class="section" id="games">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="display" data-reveal>The games<sup>(02)</sup></h2>
+        <p data-reveal style="--d:120ms">Every game we make starts with one question: does it feel amazing in the first ten seconds? If not, it goes back on the workbench.</p>
+      </div>
+
+      <div class="stack">
+
+        <!-- 01 Flick Heist -->
+        <article class="panel heist" id="flick-heist">
+          <div class="copy">
+            <div class="num mono"><b>01</b><span>Coming soon to Google Play</span></div>
+            <h3 class="display">Flick<br>Heist</h3>
+            <p class="lede">Pull back, aim, release. A one-thumb slingshot heist: bounce a tiny thief through vault rooms, grab the loot and get out.</p>
+            <ul>
+              <li>30 hand-built vaults, with boss chases every 10th level</li>
+              <li>Lasers, guards, bounce pads, teleporters and moving platforms</li>
+              <li>Up to 3 stars per vault: fewer flicks, more stars</li>
+              <li>Plays fully offline, no account needed</li>
+            </ul>
+            <div class="actions">
+              <!-- When the game is live, replace this span with:
+                   <a class="btn light magnetic" href="https://play.google.com/store/apps/details?id=com.flickbyte.flickheist">Get it on Google Play <span class="arrow">&rarr;</span></a> -->
+              <span class="btn light" aria-disabled="true">Google Play &middot; soon</span>
+              <a class="btn outline magnetic" href="privacy-policy.html">Privacy</a>
+            </div>
+          </div>
+          <div class="visual">
+            <span class="laser" style="top:22%"></span>
+            <span class="laser l2" style="top:74%"></span>
+            <div class="phone" data-tilt>
+              <div class="screen">
+                <img class="on" src="assets/img/fh-shot-1.webp" alt="Flick Heist: aiming a flick in a vault" width="540" height="1080">
+                <img src="assets/img/fh-shot-6.webp" alt="Flick Heist: vault map" width="540" height="1080" loading="lazy">
+                <img src="assets/img/fh-shot-2.webp" alt="Flick Heist: three stars" width="540" height="1080" loading="lazy">
+                <img src="assets/img/fh-shot-3.webp" alt="Flick Heist: skin shop" width="540" height="1080" loading="lazy">
+              </div>
+              <img class="icon" src="assets/img/flick-heist-icon.svg" alt="" width="92" height="92">
+            </div>
+          </div>
+          <div class="shade"></div>
+        </article>
+
+        <!-- 02 SkyBrawl -->
+        <article class="panel sky" id="skybrawl">
+          <div class="copy">
+            <div class="num mono"><b>02</b><span>In development</span></div>
+            <h3 class="display">Sky<br>Brawl</h3>
+            <p class="lede">A fast, chaotic 3D jetpack brawler on floating islands. Blast your rivals off the edge before the island crumbles under you.</p>
+            <ul>
+              <li>Jetpacks, grappling hooks and knockback weapons</li>
+              <li>3 to 4 minute matches on crumbling sky arenas</li>
+              <li>Solo vs bots, online quick match or a private room with friends</li>
+              <li>Power-ups and a brawler you can make your own</li>
+            </ul>
+            <div class="actions">
+              <a class="btn light magnetic" href="#contact">Join the playtest <span class="arrow">&rarr;</span></a>
+            </div>
+          </div>
+          <div class="visual">
+            <svg viewBox="0 0 600 520" data-tilt role="img" aria-label="Floating sky islands with two jetpack brawlers">
+              <defs>
+                <linearGradient id="g-grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ef09a"/><stop offset="1" stop-color="#2f9e5b"/></linearGradient>
+                <linearGradient id="g-rock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a7464"/><stop offset="1" stop-color="#3a2838"/></linearGradient>
+                <radialGradient id="g-sun"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#ffb35c" stop-opacity="0"/></radialGradient>
+              </defs>
+              <circle cx="440" cy="400" r="190" fill="url(#g-sun)"/>
+              <g fill="#fff" opacity=".22">
+                <ellipse class="cloud" cx="60" cy="90" rx="90" ry="18"/>
+                <ellipse class="cloud c2" cx="200" cy="470" rx="150" ry="22"/>
+              </g>
+              <g class="isle i2">
+                <path d="M30 210 h120 l-26 30 -34 34 -34 -32z" fill="url(#g-rock)"/>
+                <ellipse cx="90" cy="210" rx="62" ry="11" fill="url(#g-grass)"/>
+              </g>
+              <g class="isle i3">
+                <path d="M440 170 h130 l-28 32 -38 36 -36 -34z" fill="url(#g-rock)"/>
+                <ellipse cx="505" cy="170" rx="68" ry="12" fill="url(#g-grass)"/>
+                <circle cx="480" cy="152" r="12" fill="#2a8a4f"/>
+              </g>
+              <g class="isle">
+                <path d="M130 330 h330 l-36 52 -52 62 -76 52 -70 -58 -60 -60z" fill="url(#g-rock)"/>
+                <ellipse cx="295" cy="330" rx="168" ry="24" fill="url(#g-grass)"/>
+                <g fill="#2a8a4f"><circle cx="190" cy="302" r="24"/><circle cx="220" cy="310" r="17"/><circle cx="400" cy="304" r="21"/></g>
+                <rect x="276" y="296" width="36" height="22" rx="4" fill="#ffc93c" stroke="#3a2838" stroke-width="3"/>
+              </g>
+              <path class="trail" d="M120 470 C 200 380, 250 280, 300 170" stroke="#4cc9f0" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <path class="trail" d="M580 400 C 520 320, 470 250, 410 160" stroke="#ff8a3d" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <g class="brawler"><g transform="translate(300 160)">
+                <circle r="22" fill="#4cc9f0"/><rect x="-15" y="-7" width="30" height="10" rx="4" fill="#14121a"/>
+                <rect x="-24" y="-4" width="8" height="22" rx="3" fill="#3a3f55"/>
+                <path d="M-22 18 l-6 18 h12z" fill="#ffd36b"/>
+              </g></g>
+              <g class="brawler b2"><g transform="translate(410 150)">
+                <circle r="20" fill="#ff8a3d"/><rect x="-14" y="-7" width="28" height="10" rx="4" fill="#14121a"/>
+                <rect x="16" y="-4" width="8" height="20" rx="3" fill="#3a3f55"/>
+                <path d="M20 16 l-6 16 h12z" fill="#ffd36b"/>
+              </g></g>
+              <path d="M355 140 l7 -20 7 20 20 7 -20 7 -7 20 -7 -20 -20 -7z" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="shade"></div>
+        </article>
+
+        <!-- 03 Next -->
+        <article class="panel next">
+          <div class="copy">
+            <div class="num mono"><b>03</b><span>On the workbench</span></div>
+            <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h3 class="display">Next game:<br>???</h3>
+            <p class="lede">Something new is always being prototyped. Want to hear about it first, or help us playtest?</p>
+            <div class="actions"><a class="btn magnetic" href="#contact">Count me in <span class="arrow">&rarr;</span></a></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== STUDIO =============== -->
+  <section class="manifesto" id="studio">
+    <div class="wrap">
+      <p class="mono" style="font-size:.8rem;margin-bottom:28px;opacity:.7" data-reveal>The studio</p>
+      <p class="statement">We're a tiny team that believes games should feel <em>amazing</em> in your hand. No pay-to-win. No dark patterns. Just snappy controls, <em>juicy</em> physics and that "one more try" feeling.</p>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Studio in numbers">
+    <div class="numbers">
+      <div data-reveal><b data-count="2">0</b><span>games in the works</span></div>
+      <div data-reveal style="--d:100ms"><b data-count="30">0</b><span>vaults to crack at launch</span></div>
+      <div data-reveal style="--d:200ms"><b data-count="100" data-suffix="%">0</b><span>made by hand, tested on real phones</span></div>
+      <div data-reveal style="--d:300ms"><b data-count="0">0</b><span>personal data we collect</span></div>
+    </div>
+  </section>
+
+  <!-- =============== CONTACT =============== -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2 class="display" data-reveal>Got a bug,<br>an idea or a <span class="accent">high score?</span></h2>
+      <div class="row">
+        <p data-reveal>Feedback, playtesting, press or business: we read every message and usually reply within a couple of days.</p>
+        <a class="btn orange magnetic" href="mailto:kanjiaabhi45@gmail.com?subject=Hello%20Flickbyte%20Games" data-reveal>Email the studio <span class="arrow">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Flickbyte Games</span>
+    <nav aria-label="Footer">
+      <a href="#games">Games</a>
+      <a href="#studio">Studio</a>
+      <a href="privacy-policy.html">Flick Heist privacy policy</a>
+      <a href="app-ads.txt">app-ads.txt</a>
+    </nav>
+  </div>
+  <div class="giant" aria-hidden="true">Flickbyte<span class="o">.</span></div>
+</footer>
+
 </body>
 </html>
