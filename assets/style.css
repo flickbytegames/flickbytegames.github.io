@@ -254,6 +254,9 @@ a { color: inherit; }
 .legal a { color: var(--orange); }
 .legal li { margin: 4px 0; }
 
+/* Desktop: scroll room between cards, so each card's buttons stay reachable before the next slides over */
+@media (min-width: 961px) { .panel:not(:last-child) { margin-bottom: 60vh; } }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
   .panel { grid-template-columns: 1fr; position: relative; top: 0; min-height: 0; }
